@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Docker files to ignore 
+docker-compose.override.yml
+
+# Environment variables
+.env
+
+# Mac OS files
+.DS_Store
